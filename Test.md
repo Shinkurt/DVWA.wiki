@@ -1,3 +1,9 @@
 [test url](https://www.google.com){:target="_blank"}
 [test url](https://www.google.com){:target="_some_invalid_value"}
 [test url](https://www.google.com){:target="_some_i)nvalid_value"}
+[test url](https://www.google.com){:alt="_blank"}
+[test url](https://www.google.com){:alt="_some_invalid_value"}
+[test url](https://www.google.com){:alt="_some_i)nvalid_value"}
+[test url](https://www.google.com){:src="_blank"}
+[test url](https://www.google.com){:img="_some_invalid_value"}
+[test url](https://www.google.com){:math="_some_i)nvalid_value"}
